@@ -7,4 +7,9 @@ Rails.application.routes.draw do
 
   # Defines the root path route ("/")
   # root "posts#index"
+  # get "/", to: "pages#home"
+  root to: "pages#home"
+  # http_verb "/path", to: "controller#action"
+  get "about", to: "pages#about", as: :about
+  get "contact", to: "pages#contact"
 end
